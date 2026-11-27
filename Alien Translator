@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<head>
+    <tittle>Alien Language Translator</tittle>
+    <link rel="stylesheet" herf="style.css">
+    </head>
+    <body>
+        <h1>Alien Language Translator</h1>
+        <img src="alien.png" width="150">
+        <div class="Translator">
+        <div class="english">
+        <h2>English</h2>
+        <p>Hello</p>
+        </div>
+        <h2 class="arrow">&#8594</h2>
+        <div class="alien">
+            <h2>alien</h2>
+            <p>zog Hello</p>
+        </div>
+        </div>
+        <h3>Discover language form another planet!</h3>
+        <scirpt src="script.js"></scirpt>
+        </body>
+        </html>
